@@ -228,28 +228,8 @@ flowchart LR
 <div align="center">
   <a href="https://github.com/aryan-amdavadi">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=aryan-amdavadi&amp;show_icons=true&amp;hide_rank=true&amp;theme=transparent&amp;title_color=A5B4FC&amp;text_color=CBD5E1&amp;icon_color=5EEAD4&amp;border_color=30363D&amp;hide_title=false" />
-      <img width="49%" src="https://github-readme-stats.vercel.app/api?username=aryan-amdavadi&amp;show_icons=true&amp;hide_rank=true&amp;theme=default&amp;title_color=4338CA&amp;text_color=334155&amp;icon_color=0F766E&amp;border_color=D0D7DE" alt="GitHub public statistics" />
-    </picture>
-  </a>
-  <a href="https://github.com/aryan-amdavadi?tab=repositories">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=aryan-amdavadi&amp;layout=compact&amp;langs_count=6&amp;theme=transparent&amp;title_color=A5B4FC&amp;text_color=CBD5E1&amp;border_color=30363D" />
-      <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryan-amdavadi&amp;layout=compact&amp;langs_count=6&amp;theme=default&amp;title_color=4338CA&amp;text_color=334155&amp;border_color=D0D7DE" alt="Languages by public repository code size" />
-    </picture>
-  </a>
-  <br /><br />
-  <a href="https://github.com/aryan-amdavadi">
-    <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=aryan-amdavadi&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=00000000&amp;ring=818CF8&amp;fire=5EEAD4&amp;currStreakLabel=A5B4FC" />
       <img width="77%" src="https://streak-stats.demolab.com/?user=aryan-amdavadi&amp;theme=default&amp;hide_border=true&amp;background=00000000&amp;ring=5B46B2&amp;fire=0F766E&amp;currStreakLabel=4338CA" alt="GitHub contribution streak" />
-    </picture>
-  </a>
-  <br /><br />
-  <a href="https://github.com/aryan-amdavadi">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=aryan-amdavadi&amp;bg_color=0D1117&amp;color=A5B4FC&amp;line=818CF8&amp;point=5EEAD4&amp;area=true&amp;area_color=312E81&amp;hide_border=true&amp;custom_title=Contribution%20Timeline" />
-      <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=aryan-amdavadi&amp;bg_color=FFFFFF&amp;color=4338CA&amp;line=5B46B2&amp;point=0F766E&amp;area=true&amp;area_color=C7D2FE&amp;hide_border=true&amp;custom_title=Contribution%20Timeline" alt="Recent GitHub contribution activity timeline" />
     </picture>
   </a>
   <br />
